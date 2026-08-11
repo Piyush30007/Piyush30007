@@ -15,20 +15,22 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Building+AI+%26+Machine+Learning+Projects;Exploring+Computer+Vision+%26+NLP;Competitive+Programming+Enthusiast;Turning+Ideas+Into+Real+Applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=750&lines=Building+AI+%26+Machine+Learning+Projects;Exploring+Computer+Vision+%26+NLP;Competitive+Programming+Enthusiast;600%2B+LeetCode+Problems+Solved;1350%2B+DSA+%26+CP+Problems+Solved" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎓 **B.Tech in Mathematics & Computing** at **IIIT Bhagalpur**
-* 🤖 Interested in **Artificial Intelligence, Machine Learning, Data Science & Computer Vision**
-* 🧠 Strong interest in **DSA, Algorithms & Competitive Programming**
-* 🔭 Currently building **Smart Attendance System**
-* 🌱 Currently exploring **Deep Learning, NLP, LLMs & AI Engineering**
-* 💬 Ask me about **AI/ML, Python, C++, DSA & Computer Vision**
-* 📫 Reach me at **[piyushrajput846007@gmail.com](mailto:piyushrajput846007@gmail.com)**
+- 🎓 **B.Tech in Mathematics & Computing** at **IIIT Bhagalpur**
+- 🤖 Interested in **Artificial Intelligence, Machine Learning, Data Science & Computer Vision**
+- 🧠 Solved **1350+ DSA & Competitive Programming problems**
+- 🔥 Maintaining a **250+ day coding streak**
+- 🟠 Solved **600+ problems on LeetCode**
+- 🔭 Currently building **Smart Attendance System**
+- 🌱 Exploring **Deep Learning, NLP, LLMs & AI Engineering**
+- 💬 Ask me about **AI/ML, Python, C++, DSA & Computer Vision**
+- 📫 Reach me at **piyushrajput846007@gmail.com**
 
 ---
 
@@ -42,7 +44,7 @@ A full-stack attendance management system designed to simplify student attendanc
 
 `React` `JavaScript` `Python` `FastAPI` `MySQL` `Computer Vision`
 
-🔗 **Repository:**
+🔗 **Repository:**  
 https://github.com/Piyush30007/Smart-Attendance-V2
 
 ---
@@ -52,7 +54,7 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 ### 🤖 AI / Machine Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" />
 </p>
 
 `Machine Learning` · `Deep Learning` · `Computer Vision` · `NLP` · `LLMs`
@@ -60,7 +62,7 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 ### 💻 Programming & DSA
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,c,python,java" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,java" />
 </p>
 
 `Data Structures` · `Algorithms` · `Competitive Programming`
@@ -68,13 +70,13 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 ### 🗄️ Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql" />
 </p>
 
 ### 🛠️ Tools & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
 </p>
 
 ---
@@ -82,37 +84,60 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 ## 🏆 Competitive Programming
 
 <p align="center">
-  <a href="https://codeforces.com/profile/Piyush3007">
-    <img src="https://img.shields.io/badge/Codeforces-2★-1f8acb?style=for-the-badge&logo=codeforces&logoColor=white"/>
+
+  <a href="https://codeforces.com/profile/piyush_30007">
+    <img src="https://img.shields.io/badge/Codeforces-Pupil-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
   </a>
-  <a href="https://leetcode.com/u/Piyush3007/">
-    <img src="https://img.shields.io/badge/LeetCode-200%2B%20Problems-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
+
+  <a href="https://leetcode.com/piyush__3007/">
+    <img src="https://img.shields.io/badge/LeetCode-600%2B%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
   </a>
+
   <a href="https://www.codechef.com/users/piyush_00007">
-    <img src="https://img.shields.io/badge/CodeChef-Rank%20736-brown?style=for-the-badge&logo=codechef&logoColor=white"/>
+    <img src="https://img.shields.io/badge/CodeChef-3★-brown?style=for-the-badge&logo=codechef&logoColor=white"/>
   </a>
+
+  <a href="https://codolio.com/profile/piyush__3007">
+    <img src="https://img.shields.io/badge/Codolio-Profile-8A2BE2?style=for-the-badge"/>
+  </a>
+
 </p>
 
-* ⭐ **Codeforces:** 2★
-* 🟠 **LeetCode:** 200+ problems solved
-* 🏅 **CodeChef:** Best Global Rank **736** in Starter 213
+### 📊 My Coding Journey
+
+| Platform | Achievement |
+|----------|-------------|
+| 🟠 LeetCode | **600+ Problems Solved** |
+| 🧠 DSA + CP | **1350+ Problems Solved** |
+| 🔵 Codeforces | **Pupil** |
+| 🟤 CodeChef | **3★** |
+| 🔥 Coding Streak | **250+ Days** |
+| 🏅 CodeChef | **Best Global Rank 736 — Starter 213** |
+
+---
+
+## 🔥 Coding Streak
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Coding%20Streak-250%2B%20Days-orange?style=for-the-badge&logo=github"/>
+</p>
+
+<p align="center">
+  <b>Consistency > Motivation 🚀</b>
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Piyush30007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Piyush30007&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Piyush30007&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Piyush30007&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 📈 Contribution Graph
+## 📈 GitHub Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Piyush30007&theme=tokyo-night&hide_border=true" />
@@ -125,27 +150,35 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 <p align="center">
 
 <a href="https://linkedin.com/in/piyush-singh-7b5245324">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/Piyush30007">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://leetcode.com/u/Piyush3007/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
+<a href="https://leetcode.com/piyush__3007/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
-<a href="https://codeforces.com/profile/Piyush3007">
-<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+<a href="https://codeforces.com/profile/piyush_30007">
+  <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
+
+<a href="https://www.codechef.com/users/piyush_00007">
+  <img src="https://img.shields.io/badge/CodeChef-brown?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
 <a href="https://www.kaggle.com/piyush30007">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+</a>
+
+<a href="https://codolio.com/profile/piyush__3007">
+  <img src="https://img.shields.io/badge/Codolio-8A2BE2?style=for-the-badge"/>
 </a>
 
 <a href="https://www.instagram.com/piyush__3007/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 </p>
@@ -155,20 +188,11 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 ## 💡 Current Focus
 
 ```text
-🤖 AI / Machine Learning
+🤖 Artificial Intelligence & Machine Learning
 👁️ Computer Vision
 🧠 NLP & LLM Applications
 ⚡ AI Engineering
-💻 Competitive Programming
+💻 Data Structures & Algorithms
+🏆 Competitive Programming
 🏗️ Building Real-World Projects
-```
-
----
-
-<p align="center">
-  <b>⭐ If you find my projects interesting, consider giving them a star!</b>
-</p>
-
-<p align="center">
-  <i>“Building. Learning. Solving. Repeating.” 🚀</i>
-</p>
+🔥 Maintaining Consistency
