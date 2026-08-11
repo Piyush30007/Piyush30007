@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Piyush Singh
 
-### 🚀 Data Science & AI/ML Engineer | Competitive Programmer | B.Tech @ IIIT Bhagalpur
+### 🚀 AI/ML Engineer | GenAI & Agentic AI | Computer Vision | Competitive Programmer | B.Tech @ IIIT Bhagalpur
 
 <p align="center">
   <a href="https://github.com/Piyush30007">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=750&lines=Building+AI+%26+Machine+Learning+Projects;Exploring+Computer+Vision+%26+NLP;Competitive+Programming+Enthusiast;600%2B+LeetCode+Problems+Solved;1350%2B+DSA+%26+CP+Problems+Solved" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=800&lines=Building+AI+%26+Machine+Learning+Projects;Exploring+Generative+AI+%26+LLMs;Building+Agentic+AI+Applications;Exploring+Computer+Vision+%26+NLP;600%2B+LeetCode+Problems+Solved;1350%2B+DSA+%26+CP+Problems+Solved" alt="Typing SVG" />
 </p>
 
 ---
@@ -23,13 +23,15 @@
 ## 👨‍💻 About Me
 
 - 🎓 **B.Tech in Mathematics & Computing** at **IIIT Bhagalpur**
-- 🤖 Interested in **Artificial Intelligence, Machine Learning, Data Science & Computer Vision**
+- 🤖 Interested in **AI/ML, Generative AI, Agentic AI & Computer Vision**
 - 🧠 Solved **1350+ DSA & Competitive Programming problems**
-- 🔥 Maintaining a **250+ day coding streak**
 - 🟠 Solved **600+ problems on LeetCode**
-- 🔭 Currently building **Smart Attendance System**
-- 🌱 Exploring **Deep Learning, NLP, LLMs & AI Engineering**
-- 💬 Ask me about **AI/ML, Python, C++, DSA & Computer Vision**
+- 🔥 Maintaining a **250+ day coding streak**
+- 🧩 Building applications using **LLMs, RAG, AI Agents & Generative AI**
+- 👁️ Exploring **Computer Vision, NLP & Large Language Models**
+- 🔭 Currently building a **Smart Attendance System**
+- 🌱 Continuously learning **AI Engineering & Agentic AI**
+- 💬 Ask me about **AI/ML, GenAI, Python, C++, DSA & Computer Vision**
 - 📫 Reach me at **piyushrajput846007@gmail.com**
 
 ---
@@ -38,7 +40,7 @@
 
 ### 🧑‍🏫 Smart Attendance System
 
-A full-stack attendance management system designed to simplify student attendance tracking.
+A full-stack attendance management system designed to simplify and automate student attendance tracking.
 
 **Tech Stack**
 
@@ -57,7 +59,13 @@ https://github.com/Piyush30007/Smart-Attendance-V2
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv" />
 </p>
 
-`Machine Learning` · `Deep Learning` · `Computer Vision` · `NLP` · `LLMs`
+`Machine Learning` · `Deep Learning` · `Computer Vision` · `NLP`
+
+### ✨ Generative AI & Agentic AI
+
+`Generative AI` · `LLMs` · `RAG` · `AI Agents` · `Agentic AI` · `Prompt Engineering`
+
+`LangChain` · `LangGraph` · `Vector Databases` · `Embeddings` · `LLM APIs`
 
 ### 💻 Programming & DSA
 
@@ -128,15 +136,6 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Piyush30007&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Piyush30007&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 📈 GitHub Contribution Graph
 
 <p align="center">
@@ -189,10 +188,12 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 
 ```text
 🤖 Artificial Intelligence & Machine Learning
+✨ Generative AI & Large Language Models
+🧩 Agentic AI & AI Agents
+🔍 RAG & Vector Search
 👁️ Computer Vision
-🧠 NLP & LLM Applications
-⚡ AI Engineering
+🧠 NLP
 💻 Data Structures & Algorithms
 🏆 Competitive Programming
-🏗️ Building Real-World Projects
+🏗️ Building Real-World AI Applications
 🔥 Maintaining Consistency
