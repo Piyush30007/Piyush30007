@@ -120,7 +120,7 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 | 🔵 Codeforces | **Pupil** |
 | 🟤 CodeChef | **3★** |
 | 🔥 Coding Streak | **250+ Days** |
-| 🏅 CodeChef | **Best Global Rank 736 — Starter 213** |
+| 🏅 CodeChef | **Best Global Rank 76 — Starter 235** |
 
 ---
 
