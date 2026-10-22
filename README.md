@@ -70,7 +70,7 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 ### 💻 Programming & DSA
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,java" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,python" />
 </p>
 
 `Data Structures` · `Algorithms` · `Competitive Programming`
@@ -78,7 +78,7 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 ### 🗄️ Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
 </p>
 
 ### 🛠️ Tools & Technologies
