@@ -24,9 +24,9 @@
 
 - 🎓 **B.Tech in Mathematics & Computing** at **IIIT Bhagalpur**
 - 🤖 Interested in **AI/ML, Generative AI, Agentic AI & Computer Vision**
-- 🧠 Solved **1350+ DSA & Competitive Programming problems**
-- 🟠 Solved **600+ problems on LeetCode**
-- 🔥 Maintaining a **250+ day coding streak**
+- 🧠 Solved **1500+ DSA & Competitive Programming problems**
+- 🟠 Solved **700+ problems on LeetCode**
+- 🔥 Maintaining a **300+ day coding streak**
 - 🧩 Building applications using **LLMs, RAG, AI Agents & Generative AI**
 - 👁️ Exploring **Computer Vision, NLP & Large Language Models**
 - 🔭 Currently building a **Smart Attendance System**
@@ -44,7 +44,7 @@ A full-stack attendance management system designed to simplify and automate stud
 
 **Tech Stack**
 
-`React` `JavaScript` `Python` `FastAPI` `MySQL` `Computer Vision`
+ `Python` `FastAPI` `MySQL` `Computer Vision`
 
 🔗 **Repository:**  
 https://github.com/Piyush30007/Smart-Attendance-V2
@@ -115,11 +115,11 @@ https://github.com/Piyush30007/Smart-Attendance-V2
 
 | Platform | Achievement |
 |----------|-------------|
-| 🟠 LeetCode | **600+ Problems Solved** |
-| 🧠 DSA + CP | **1350+ Problems Solved** |
+| 🟠 LeetCode | **700+ Problems Solved** |
+| 🧠 DSA + CP | **1500+ Problems Solved** |
 | 🔵 Codeforces | **Pupil** |
 | 🟤 CodeChef | **3★** |
-| 🔥 Coding Streak | **250+ Days** |
+| 🔥 Coding Streak | **300+ Days** |
 | 🏅 CodeChef | **Best Global Rank 76 — Starter 235** |
 
 ---
